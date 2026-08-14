@@ -1,0 +1,317 @@
+from tkinter import *
+from tkinter import messagebox
+
+#-----------------------
+# funciones de la app
+#-----------------------
+
+# abrir toplevel nacimiento
+def abrir_toplevel_nacimiento():
+    global toplevel_nacimiento
+    toplevel_nacimiento = Toplevel()
+    toplevel_nacimiento.title("fecha de nacimiento")
+    toplevel_nacimiento.resizable(False, False)
+    toplevel_nacimiento.geometry("390x180")
+    toplevel_nacimiento.config(bg="pink")
+    titulo = Label(toplevel_nacimiento, text="San Gil, Santander")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=10)
+    titulo = Label(toplevel_nacimiento, text="19/12/2010")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=60)
+
+        
+# abrir toplevel salud
+def abrir_toplevel_salud():
+    global toplevel_salud
+    toplevel_salud = Toplevel()
+    toplevel_salud.title("datos medicos")
+    toplevel_salud.resizable(False, False)
+    toplevel_salud.geometry("390x200")
+    toplevel_salud.config(bg="lightblue")
+    titulo = Label(toplevel_salud, text="soy o+")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=10)
+    titulo = Label(toplevel_salud, text="peso 57 kg")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=50)
+    titulo = Label(toplevel_salud, text="mido 157")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=93)
+    titulo = Label(toplevel_salud, text="no soy alergica a nada")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=130)
+
+
+
+# abrir toplevel familia
+def abrir_toplevel_familia():
+    global toplevel_familia
+    toplevel_familia = Toplevel()
+    toplevel_familia.title("integrantes de la familia")
+    toplevel_familia.resizable(False, False)
+    toplevel_familia.geometry("390x230")
+    toplevel_familia.config(bg="pink")
+    titulo = Label(toplevel_familia, text="mi mamá")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=10)
+    titulo = Label(toplevel_familia, text="mi hermana  ")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=50)
+    titulo = Label(toplevel_familia, text="mi padrastro  ")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=90)
+    titulo = Label(toplevel_familia, text="mis abuelas  ")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=130)
+
+
+# abrir toplevel educacion
+def abrir_toplevel_educacion():
+    global toplevel_educacion
+    toplevel_educacion = Toplevel()
+    toplevel_educacion.title("educacion")
+    toplevel_educacion.resizable(False, False)
+    toplevel_educacion.geometry("390x230")
+    toplevel_educacion.config(bg="lightblue")
+    titulo = Label( toplevel_educacion, text="estudie en la:")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 18))
+    titulo.place(x=10, y=10)
+    titulo = Label(toplevel_educacion, text="Dumbo")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 18))
+    titulo.place(x=10, y=50)
+    titulo = Label( toplevel_educacion, text="Niña Maria")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 18))
+    titulo.place(x=10, y=90)
+    titulo = Label( toplevel_educacion, text="Presentación")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 18))
+    titulo.place(x=10, y=130)
+    titulo = Label( toplevel_educacion, text="actualmente en el Guanentá")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 18))
+    titulo.place(x=10, y=170)
+
+# abrir toplevel amigos
+def abrir_toplevel_amigos():
+    global toplevel_amigos
+    toplevel_amigos = Toplevel()
+    toplevel_amigos.title("amigos")
+    toplevel_amigos.resizable(False, False)
+    toplevel_amigos.geometry("390x230")
+    toplevel_amigos.config(bg="lightblue")
+    titulo = Label( toplevel_amigos, text="Shopia")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=10)
+    titulo = Label( toplevel_amigos, text="Maria")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=50)
+    titulo = Label( toplevel_amigos, text="Kamila")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=90)
+    titulo = Label( toplevel_amigos, text="Lorenzo")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=130)
+    titulo = Label( toplevel_amigos, text="Michaell")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=170)
+    titulo = Label( toplevel_amigos, text="Dyaneris")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=140, y=10)
+    titulo = Label( toplevel_amigos, text="Sara")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=140, y=50)
+               
+    
+
+# abrir toplevel hobbies
+def abrir_toplevel_hobbies():
+    global toplevel_hobbies
+    toplevel_hobbies = Toplevel()
+    toplevel_hobbies.title("hobbies")
+    toplevel_hobbies.resizable(False, False)
+    toplevel_hobbies.geometry("390x180")
+    toplevel_hobbies.config(bg="lightblue")
+    titulo = Label( toplevel_hobbies, text="ver peliculas")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=10)
+    titulo = Label( toplevel_hobbies, text="salir con amigos")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=50)
+    titulo = Label( toplevel_hobbies, text="Dormir")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=100)
+    titulo = Label( toplevel_hobbies, text="Comer")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=240, y=10)
+        
+
+# abrir toplevel horario
+def abrir_toplevel_horario():
+    global toplevel_horario
+    toplevel_horario = Toplevel()
+    toplevel_horario.title("horarios")
+    toplevel_horario.resizable(False, False)
+    toplevel_horario.geometry("390x200")
+    toplevel_horario.config(bg="pink")
+    titulo = Label( toplevel_horario, text="me levanto a las 7am")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 19))
+    titulo.place(x=10, y=10)
+    titulo = Label( toplevel_horario, text="me voy al colegio a las 12pm")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 19))
+    titulo.place(x=10, y=50) 
+    titulo = Label( toplevel_horario, text="me acuesto a las 10 o 11pm")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 19))
+    titulo.place(x=10, y=90)
+
+# abrir toplevel  plan del examen
+def abrir_toplevel_plan_del_examen():
+    global toplevel_plan_del_examen
+    toplevel_plan_del_examen = Toplevel()
+    toplevel_plan_del_examen.title("plan del examen")
+    toplevel_plan_del_examen.resizable(False, False)
+    toplevel_plan_del_examen.geometry("390x180")
+    toplevel_plan_del_examen.config(bg="lightblue")
+    titulo = Label( toplevel_plan_del_examen,text="Estudiar")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=10)
+    titulo = Label( toplevel_plan_del_examen,text="Leer mas")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=50)
+    titulo = Label( toplevel_plan_del_examen,text="Hacer simulacros")
+    titulo.config(bg = "lightblue", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=90)
+                    
+
+# abrir toplevel proyecto de vida
+def abrir_toplevel_proyecto_vida():
+    global toplevel_proyecto_vida
+    toplevel_proyecto_vida = Toplevel()
+    toplevel_proyecto_vida.title("proyecto de vida")
+    toplevel_proyecto_vida.resizable(False, False)
+    toplevel_proyecto_vida.geometry("450x230")
+    toplevel_proyecto_vida.config(bg="pink")
+    titulo = Label(toplevel_proyecto_vida, text="Quiero estudiar belleza")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=10)
+    titulo = Label(toplevel_proyecto_vida, text="Ser profecional")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=50)
+    titulo = Label(toplevel_proyecto_vida, text="Tener mi propio negocio")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=90)
+
+    
+    img_a = PhotoImage(file = "carrera.png")
+    lb_logo = Label (toplevel_proyecto_vida, image= img_a)
+    lb_logo.image = img_a
+    lb_logo.place(x=330, y=20)
+
+    
+
+# abrir toplevel tema libre
+def abrir_toplevel_tema_libre():
+    global toplevel_tema_libre
+    toplevel_tema_libre = Toplevel()
+    toplevel_tema_libre.title("tema libre")
+    toplevel_tema_libre.resizable(False, False)
+    toplevel_tema_libre.geometry("390x200")
+    toplevel_tema_libre.config(bg="pink")
+    titulo = Label( toplevel_tema_libre,text="Me gusta escuchar musica")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=10)
+    titulo = Label( toplevel_tema_libre,text="mientras hago aseo")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=50)
+    titulo = Label( toplevel_tema_libre,text="y me gusta mucho el sushi")
+    titulo.config(bg = "pink", fg= "black", font= ("Helvectica", 20))
+    titulo.place(x=10, y=90)
+                        
+
+#-------------------
+# ventana principal
+#--------------------
+    
+ventana_principal= Tk()
+
+# titulo de la ventana 
+ventana_principal.title("Paula.")
+
+# tamaño de la ventana
+ventana_principal.geometry("500x450")
+
+# desabilitar boton de maximizar
+ventana_principal.resizable(False, False)
+
+# color de fondo
+ventana_principal.config(bg="lightblue")
+
+#-------------------
+# variables globales
+#--------------------
+c = StringVar()
+kf = StringVar()
+
+#-----------------------
+# frame entrada datos
+#-----------------------
+
+frame_entrada = Frame(ventana_principal)
+frame_entrada.config(bg="pink", width=480, height=400)
+frame_entrada.place(x=10, y=30)
+
+# logo de la app
+logo = PhotoImage(file = "hello kitty.png")
+lb_logo = Label (frame_entrada, image=logo, bg="pink")
+lb_logo.place(x=90, y=60)
+
+# logo de la app
+logo_2 = PhotoImage(file = "paula.png")
+lb_logo_2 = Label (frame_entrada, image=logo_2, bg="white")
+lb_logo_2.place(x=300, y=5)
+
+# titulo de la app
+titulo = Label(frame_entrada, text="Maria Paula Carreño")
+titulo.config(bg = "white", fg= "black", font= ("Helvectica", 20))
+titulo.place(x=20, y=10)
+
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text= "nacimiento", command= abrir_toplevel_nacimiento, bg="white", width=11, height=1)
+bt_informacion.place(x=20, y=190)
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text="datos medicos", command= abrir_toplevel_salud, bg="white", width=11, height=1)
+bt_informacion.place(x=20, y=240)
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text="familia", command= abrir_toplevel_familia, bg="white", width=11, height=1)
+bt_informacion.place(x=20, y=300)
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text="educacion", command= abrir_toplevel_educacion, bg="white", width=11, height=1)
+bt_informacion.place(x=20, y=350)
+
+#boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text="amigos", command= abrir_toplevel_amigos, bg="white", width=11, height=1)
+bt_informacion.place(x=210, y=300)
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text="hobbies", command= abrir_toplevel_hobbies, bg="white", width=11, height=1)
+bt_informacion.place(x=210, y=190)
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text="horario", command= abrir_toplevel_horario, bg="white", width=11, height=1)
+bt_informacion.place(x=210, y=240)
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text=" examen", command= abrir_toplevel_plan_del_examen, bg="white", width=11, height=1)
+bt_informacion.place(x=360, y=190)
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text="proyecto de vida", command= abrir_toplevel_proyecto_vida, bg="white", width=11, height=1)
+bt_informacion.place(x=210, y=350)
+
+# boton para abrir toplevel para ingresar informacion
+bt_informacion = Button(frame_entrada, text="tema libre", command= abrir_toplevel_tema_libre, bg="white", width=11, height=1)
+bt_informacion.place(x=360, y=240)
+
+mainloop()
